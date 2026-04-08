@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Dyslexia Lens",
+  "version": "1.0",
+  "description": "Simplify web content for dyslexic users",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
